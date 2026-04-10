@@ -21,7 +21,7 @@ Feel free to add more items you are aware of.
 |Name|Production status|Restricted|
 |----|-----------------|----------|
 |[EUMETNET surface observations](https://observations.meteogate.eu/docs)|?|-|
-|[frost.met.no](https://frost-rc.met.no/docs/edr_apiref.html)|beta|?|
+|[frost.met.no v1 EDR](https://frost-rc.met.no/docs/edr_apiref.html)|beta|?|
 |[vedur.is](https://api.vedur.is/weather/)|?|-|
 |[KNMI climate and observations](https://api.dataplatform.knmi.nl/edr/v1/docs?#/)|?|-|
 |[RODEO met.hu](https://rodeo.met.hu/docs#/)|?|-|

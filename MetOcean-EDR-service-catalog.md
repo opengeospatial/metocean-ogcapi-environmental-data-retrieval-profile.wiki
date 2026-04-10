@@ -1,4 +1,6 @@
 This a draft listing of (Real Soon Now) operational MetOcean EDR services.
+Experimental/test services (like labs.metoffice.gov.uk) have been omitted since
+they may not be compliant enough to be used as examples for reference.
 Feel free to add more items you are aware of.
 
 

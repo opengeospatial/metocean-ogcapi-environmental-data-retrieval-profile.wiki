@@ -1,3 +1,6 @@
+This a draft listing of (Real Soon Now) operational MetOcean EDR services.
+Feel free to add more items you are aware of.
+
 
 ## Weather forecasts
 

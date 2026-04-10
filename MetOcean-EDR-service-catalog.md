@@ -22,11 +22,12 @@ Feel free to add more items you are aware of.
 
 |Name|Production status|Restricted|
 |----|-----------------|----------|
-|[EUMETNET surface observations](https://observations.meteogate.eu/docs)|?|-|
+|[EUMETNET E-SOH surface observations](https://observations.meteogate.eu/docs)|?|-|
 |[frost.met.no v1 EDR](https://frost-rc.met.no/docs/edr_apiref.html)|beta|?|
 |[vedur.is](https://api.vedur.is/weather/)|?|-|
 |[KNMI climate and observations](https://api.dataplatform.knmi.nl/edr/v1/docs?#/)|?|-|
 |[RODEO met.hu](https://rodeo.met.hu/docs#/)|?|-|
+|[Meteo Romania](https://odp.meteoromania.ro/edrapi/docs)|?|-|
 
 
 ## Radar data
@@ -48,5 +49,8 @@ Full list at [swim.aero](https://eur-registry.swim.aero/services).
 |Name|Production status|Restricted|Comments|
 |----|-----------------|----------|--------|
 |[aviation.met.no](https://aviation.met.no/api/apiref)|beta|-|TAF,SIGMET,AIRMET|
+|[SMHI SWIM API](https://aviation.smhi.se/edr/docs)|?|-|METAR,SIGMET,TAF|
 
+## Other
 
+- [Implementations of OGC API - EDR](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/deployments.md)
